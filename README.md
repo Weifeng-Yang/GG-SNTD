@@ -14,6 +14,6 @@ This code has built-in the FashionMNIST and Pixraw10P datasets mentioned in our 
 
 ## Reference
 <div id="refer-id"></div>
-[1] Weifeng Yang. Group Sparse Nonnegative Tucker Decomposition with Graph Regularization for Unsupervised Learning.
+[1] Group Sparse Nonnegative Tucker Decomposition with Graph Regularization for Unsupervised Learning.
 
 [2] Brett W. Bader and Tamara G. Kolda. 2006. Algorithm 862: MATLAB tensor classes for fast algorithm prototyping. ACM Trans. Math. Softw. 32, 4 (December 2006), 635–653. https://doi.org/10.1145/1186785.1186794
